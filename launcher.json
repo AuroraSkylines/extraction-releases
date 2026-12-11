@@ -1383,7 +1383,7 @@
         "path": "Dustwake_Data/Resources/unity default resources",
         "size": 5883716,
         "sha256": "32b58bdb9cf090212b46a8ca7436dcdae89e4ef43e9d55a835233c21d1347734",
-        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Resources/unity default resources.gz",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Resources/unity%20default%20resources.gz",
         "packed_size": 902726,
         "packed_sha256": "706e039e47c0691b5f3de828c2e25283488924214b31d886c012cc54c5cf7f11"
       },
