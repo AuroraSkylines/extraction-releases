@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-11",
+      "title": "First launcher build",
+      "title_de": "Erster Launcher-Build",
+      "changes": [
+        "Dustwake can now be installed and updated with the Aurora Launcher.",
+        "Early development build: Ash Creek, three weapons, enemies, backpack, extraction and the camp.",
+        "Online play: one player starts \"Dev: Server + Spieler\", the other joins by IP. Steam lobby and invites are not in yet."
+      ],
+      "changes_de": [
+        "Dustwake lässt sich jetzt über den Aurora Launcher installieren und aktualisieren.",
+        "Früher Entwicklungsstand: Ash Creek, drei Waffen, Gegner, Rucksack, Extraktion und das Lager.",
+        "Zusammen spielen: einer startet „Dev: Server + Spieler“, der andere tritt per IP bei. Steam-Lobby und Einladungen fehlen noch."
+      ]
+    }
+  ]
+}

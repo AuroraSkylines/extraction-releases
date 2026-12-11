@@ -1,0 +1,1569 @@
+{
+  "format": 1,
+  "game": {
+    "version": "0.1.0",
+    "files": [
+      {
+        "path": "Dustwake.exe",
+        "size": 667136,
+        "sha256": "281a43f39d6083eaa0f2c2cb496ee53b62b62123dd20c1f52d7a4591cf615ae1",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake.exe.gz",
+        "packed_size": 174886,
+        "packed_sha256": "c581511c3a761d74a836ddf19af1d3c05c4a571a2860e7e67f0e81211400294c"
+      },
+      {
+        "path": "UnityCrashHandler64.exe",
+        "size": 1669552,
+        "sha256": "72d4068b60949674045c2e07469e2eb6553aed1c85f5df60bcc2b8423562f184",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/UnityCrashHandler64.exe.gz",
+        "packed_size": 521167,
+        "packed_sha256": "0df0a697724ac2683e010fbfe1e5fe827b8f6a3f44a355c52f31fa29f1979140"
+      },
+      {
+        "path": "UnityPlayer.dll",
+        "size": 36913584,
+        "sha256": "b734a6782a712da6a526084524ed932fd025c59bb752acdbc90bf06ca4f160c5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/UnityPlayer.dll.gz",
+        "packed_size": 16058088,
+        "packed_sha256": "527ec28f4f6639ce21fae24b75398bf6c9956dc1692fcc0ec7dfabbed7a6da8f"
+      },
+      {
+        "path": "D3D12/D3D12Core.dll",
+        "size": 4725304,
+        "sha256": "625bd40005b1c3708695d5256ecf230d278e6b8edba5a88af70f3d91324f3052",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/D3D12/D3D12Core.dll.gz",
+        "packed_size": 1795410,
+        "packed_sha256": "bbac4da8639f50834aeb30d034ef8269b56d3da43f061ef0c9f52791c83d35f4"
+      },
+      {
+        "path": "Dustwake_Data/RuntimeInitializeOnLoads.json",
+        "size": 6796,
+        "sha256": "b8385d3ad618bf6518ea8187f3062ca93897cd67f55ea508f318f7f61f80297b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/RuntimeInitializeOnLoads.json.gz",
+        "packed_size": 986,
+        "packed_sha256": "53952a469885e615cfcd4dcf742547da2f6562493058045af399bc186ea9f0b3"
+      },
+      {
+        "path": "Dustwake_Data/ScriptingAssemblies.json",
+        "size": 4340,
+        "sha256": "7f8bb6f1c9935fa081b74edb2959d66d12adce7b52823d61b049f2e2fa19e491",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/ScriptingAssemblies.json.gz",
+        "packed_size": 944,
+        "packed_sha256": "6f21ef29c93ef33a5f104e60c2b33bd8e31170f442791a3b872c8441c582a9c3"
+      },
+      {
+        "path": "Dustwake_Data/app.info",
+        "size": 17,
+        "sha256": "8107fa77ebba3a47a1ed1fe9011287887c7ce45655a590537ececf8681e367d8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/app.info.gz",
+        "packed_size": 31,
+        "packed_sha256": "3267ce435ace645006d62688a0e2b893c931c295637d30496a8f29491e322c00"
+      },
+      {
+        "path": "Dustwake_Data/boot.config",
+        "size": 156,
+        "sha256": "9d347f29f2e7f10116f9034849ab76da7d68fb26acf4b203e2db5ac1a20ff316",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/boot.config.gz",
+        "packed_size": 143,
+        "packed_sha256": "407717b0b7c666c45a4920401bf4740402f2e34e5326b1d816d18dcf96bc78d9"
+      },
+      {
+        "path": "Dustwake_Data/globalgamemanagers",
+        "size": 205540,
+        "sha256": "7524aa7827e8da29ec6fa262c8c90e58ccf71995e6b31f900034288ccc9fbf1a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/globalgamemanagers.gz",
+        "packed_size": 71306,
+        "packed_sha256": "515cb1128998e0e92996745e755c8455bfe1a3290e042c38cc754e3472f171af"
+      },
+      {
+        "path": "Dustwake_Data/globalgamemanagers.assets",
+        "size": 949176,
+        "sha256": "2f1124fd5b7ef76b855f59c65375015e9c8215ff74dd8271f7fc0149013ffd53",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/globalgamemanagers.assets.gz",
+        "packed_size": 230312,
+        "packed_sha256": "0b7f03f7cab08fd769a38a02a3c0a9e4212e3ea5060656ba7028a4774192df42"
+      },
+      {
+        "path": "Dustwake_Data/globalgamemanagers.assets.resS",
+        "size": 6174944,
+        "sha256": "26b24bbd0bdb7017ecbac3b829c0ed7c4848bc343af5702e96ebdb75a7258b04",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/globalgamemanagers.assets.resS.gz",
+        "packed_size": 1851954,
+        "packed_sha256": "b6ddcf5f3c94c870fcd1c07b73f6be5e9021e4923a0d93f598e65d09e603e547"
+      },
+      {
+        "path": "Dustwake_Data/level0",
+        "size": 14447092,
+        "sha256": "015eda2f16908fa048d8b53aa5b9793157fef0b3519bd5c9792425776cd321d6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/level0.gz",
+        "packed_size": 8007474,
+        "packed_sha256": "e1ae25a44b5e451f83775788c08d57b1cd202ae2e56f04d69ad84057cc074fb5"
+      },
+      {
+        "path": "Dustwake_Data/level0.resS",
+        "size": 103929728,
+        "sha256": "0f361edf56ba50ef1bdc52d37ae1c5080db53493023e846e5db78927b5204bcf",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/level0.resS.gz",
+        "packed_size": 44851102,
+        "packed_sha256": "9c0e3053c90e47d92e55191f9efd49c9781d65ed475e5d8f0bcb03898bc17c84"
+      },
+      {
+        "path": "Dustwake_Data/level1",
+        "size": 66324,
+        "sha256": "ba42d4ca2303e58583e57408ce484b249d7636b486080613b24219a5f5f68e3e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/level1.gz",
+        "packed_size": 14996,
+        "packed_sha256": "9648ff18656b4f1f9b5dcc6cb6d2985c16889e8ae0fbc87ec0420c8eb8dc8127"
+      },
+      {
+        "path": "Dustwake_Data/level1.resS",
+        "size": 63360,
+        "sha256": "26add95c1e8a7f4e8f0096f0e21174bdb44028e08ab04f3d3031bbfa3b66c7a3",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/level1.resS.gz",
+        "packed_size": 9303,
+        "packed_sha256": "1daf96a2491ef7d9f89632c878f69546dc00f4c077b80f6dbed8f213348ed341"
+      },
+      {
+        "path": "Dustwake_Data/level2",
+        "size": 45780,
+        "sha256": "5242d81c7763b8cc61a6d656edcf11545d6bf31becbb30934838a9c28700452e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/level2.gz",
+        "packed_size": 10435,
+        "packed_sha256": "66580598666da30ae0788b9e081490498149f299bdf89f3ef86641b7f04686c4"
+      },
+      {
+        "path": "Dustwake_Data/level2.resS",
+        "size": 39360,
+        "sha256": "efed15a931c668d9d7e4feb978a1b99ed29e9c41738f54314d0ff3f8862ae97c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/level2.resS.gz",
+        "packed_size": 5658,
+        "packed_sha256": "9b492f8bee96436fcda35714582981bc71e807e4239472f1fb12227933136611"
+      },
+      {
+        "path": "Dustwake_Data/level3",
+        "size": 53272,
+        "sha256": "69a9c14caad3be3d2a62620af63cda6e81d9e4b90ebf45c70015d4db59f74276",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/level3.gz",
+        "packed_size": 11971,
+        "packed_sha256": "9c34af5b1ec129102f4c002b5882789d987e2128da1944caf9cb30cc19933bd4"
+      },
+      {
+        "path": "Dustwake_Data/level3.resS",
+        "size": 39360,
+        "sha256": "92ae4d89c7e10aeaf4c9f9911c11e0304e711d65f091cd3096372bb12ca597c6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/level3.resS.gz",
+        "packed_size": 5003,
+        "packed_sha256": "7150afcc9ed596c8546bb562775f7717ed0c83b720c8dfcfb464bb2e7332f260"
+      },
+      {
+        "path": "Dustwake_Data/level4",
+        "size": 37076,
+        "sha256": "6a86036f6d0ce6eb06bf0d8639f635e029cebb5530485c08140e94917e00fe9e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/level4.gz",
+        "packed_size": 8574,
+        "packed_sha256": "3b3629148d357b1922c5b93f302666f243e49d356ae6cb8885910d948904e265"
+      },
+      {
+        "path": "Dustwake_Data/level4.resS",
+        "size": 34560,
+        "sha256": "1b461605666820bc5ea0726586d94d16eb94827f723be2725671903931b5fa13",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/level4.resS.gz",
+        "packed_size": 4740,
+        "packed_sha256": "f3542bc68e9325999f1c5f89f2d6075d897540711aa4c573b92e145c37cc5473"
+      },
+      {
+        "path": "Dustwake_Data/resources.assets",
+        "size": 347384,
+        "sha256": "92563e9ae019de91d3324ec90f9388d7f9a80bb6c1d867ee723c26164739921a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/resources.assets.gz",
+        "packed_size": 57413,
+        "packed_sha256": "fb45963277a81c0408e488c1593485672fa4ffb6c904d3b60ef6099f6f53c1d2"
+      },
+      {
+        "path": "Dustwake_Data/resources.assets.resS",
+        "size": 7232,
+        "sha256": "f12f30b4c1648273e460dab9f8ec974e616980f7a3027d54ac4ca0f19ba89cd3",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/resources.assets.resS.gz",
+        "packed_size": 249,
+        "packed_sha256": "1bf7273c814e67c6cc0fdca8f6e223de8ec715bcf7a5525c2ff41a15579236cc"
+      },
+      {
+        "path": "Dustwake_Data/sharedassets0.assets",
+        "size": 10917136,
+        "sha256": "011b82bb99a63596824d969e8a451393dd463251ff6e3a2cb695081a6d039887",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/sharedassets0.assets.gz",
+        "packed_size": 5266052,
+        "packed_sha256": "3890e80b0f9d9fd4b6db6e7be46614ec1395babae0ca4486728421eb8bd1ccb0"
+      },
+      {
+        "path": "Dustwake_Data/sharedassets0.assets.resS",
+        "size": 226010864,
+        "sha256": "df0cef7957464edf0bcc217eaa27b7d2998d569693dcf60451c4afdda7aeebb7",
+        "url": "https://github.com/AuroraSkylines/extraction-releases/releases/download/v0.1.0/Dustwake_Data__sharedassets0.assets.resS.gz",
+        "packed_size": 131204971,
+        "packed_sha256": "2b95c169a479559761126d18135900da5d352623aad35d5169f44103343f0c64"
+      },
+      {
+        "path": "Dustwake_Data/sharedassets1.assets",
+        "size": 69580,
+        "sha256": "157e095651b0af060d9e828691f9a101776d11b236c3cb01465d1804bb793992",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/sharedassets1.assets.gz",
+        "packed_size": 17444,
+        "packed_sha256": "043cbf54858d5d077b6d0b679dea2582166171c6bd01de537b4320da484cfb48"
+      },
+      {
+        "path": "Dustwake_Data/sharedassets2.assets",
+        "size": 40404,
+        "sha256": "bb8d1351081630a9134ecb9a598fb41d2c43c74cc6ac2518d50bfa06ae49eadb",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/sharedassets2.assets.gz",
+        "packed_size": 9111,
+        "packed_sha256": "f4361a11e0e6dfa25df54b2cdc634ff32914f6d873eaa2293216ff8cfef6e92a"
+      },
+      {
+        "path": "Dustwake_Data/sharedassets3.assets",
+        "size": 30580,
+        "sha256": "6d4a6ce5faf78c29fd9ca45016c14f7cea3c3fde9905fee546451a45199686b2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/sharedassets3.assets.gz",
+        "packed_size": 7401,
+        "packed_sha256": "40e4629826873bf8d6a1cca0176d0139a0155172982b8c4bbba58e86a6d94d65"
+      },
+      {
+        "path": "Dustwake_Data/sharedassets4.assets",
+        "size": 10185,
+        "sha256": "78fc1237df93e2a7d43960a1dc33b8e1c8df52452486b9168b07f2902edb75d4",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/sharedassets4.assets.gz",
+        "packed_size": 1730,
+        "packed_sha256": "2cb764794866a7645416c3ba84beb384a000986983fe847dcaa751f2ec433725"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Dustwake.Core.dll",
+        "size": 52224,
+        "sha256": "45c650533977c3ccf731d2aa6d6ff22d867f9bef24f3bdabe9ae91860e82a688",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Dustwake.Core.dll.gz",
+        "packed_size": 25635,
+        "packed_sha256": "55457d41bcc6c11ffc26c28870dbcdd32a8b4fac2981c6fba3124c1b2984c254"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Dustwake.Runtime.dll",
+        "size": 245248,
+        "sha256": "4c043cd631930fb60ec13ca9c7d5a37de87d0bc9db5c35ddc778af8d25527bbf",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Dustwake.Runtime.dll.gz",
+        "packed_size": 104802,
+        "packed_sha256": "9dcd3eda7779a217b039c19ae1165e59a0b13462cb6e987d62a809e99febfec8"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Dustwake.Steam.dll",
+        "size": 6656,
+        "sha256": "b0a0b0abea98c734d4cf1c408ed33af92386ffa3867c94215c0c49ef3b37d611",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Dustwake.Steam.dll.gz",
+        "packed_size": 2805,
+        "packed_sha256": "1286af504c9e28be1c0acfd6dd80cf459c69c305e6bc96bcdc87755c1711ac57"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Dustwake.ThirdParty.SteamTransport.dll",
+        "size": 13312,
+        "sha256": "ca9bfb800186ca897788730a298efaa598ce81f53eec817e511a707e4fa2bcb4",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Dustwake.ThirdParty.SteamTransport.dll.gz",
+        "packed_size": 5466,
+        "packed_sha256": "d1aa98876b41333b0db7fa583e669fbd42da95991504ec79af94c6ef323ce485"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Mono.Security.dll",
+        "size": 241152,
+        "sha256": "75f477768ce086cd7e37c9db117bc911f2cff5be8b4d2a1fdb615a2e46e8eb7f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Mono.Security.dll.gz",
+        "packed_size": 99866,
+        "packed_sha256": "503f8d54b2a8fce7093e6d10677b7aa1776ea9a15a65fe82270864f0a42f7ff5"
+      },
+      {
+        "path": "Dustwake_Data/Managed/SteamAudioUnity.dll",
+        "size": 91136,
+        "sha256": "8f83b1a7bd25fadf0a18a8c27eb5acba56646133c08ac22ba3e91cb351d913dd",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/SteamAudioUnity.dll.gz",
+        "packed_size": 36977,
+        "packed_sha256": "d9c3645d9195261dd68e405b556672c085c7db1194cb29d1d9760e0a3ae2bf25"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.ComponentModel.Composition.dll",
+        "size": 257024,
+        "sha256": "ab6897393afcdbedcf81d6d0873d6f146c7094e1ae44a4b9e824ab07b4c47601",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.ComponentModel.Composition.dll.gz",
+        "packed_size": 102450,
+        "packed_sha256": "46dd53d1fdc892db72c268bde9a376d3eced765a6a5291acd200b9a7b45c68af"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Configuration.dll",
+        "size": 124928,
+        "sha256": "20a61177f25a5025165410187d79e4f90d2562450dc9b6050b128e1409b811ae",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Configuration.dll.gz",
+        "packed_size": 50505,
+        "packed_sha256": "2feb8abc8857dd7092dba4b120bc87a88d36fa6be90282bcc013fefb6eb1b028"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Core.dll",
+        "size": 1113088,
+        "sha256": "e8548b0b67e0684c11e74211f4a412b18c74b91ee4a00d2b633cfced1fb10460",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Core.dll.gz",
+        "packed_size": 378548,
+        "packed_sha256": "4102865d57e1e08630dcbf2aead5e6494891feca1cfc594771b0b4e35221d4ec"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Data.DataSetExtensions.dll",
+        "size": 29696,
+        "sha256": "1820baedd531ac99586ac678cedf8ab2a75529b16621ca41b991620699072456",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Data.DataSetExtensions.dll.gz",
+        "packed_size": 10894,
+        "packed_sha256": "997c1aafa90938459989cb54dcdd5e72197b1921c307781fad039427ab9ca15d"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Data.dll",
+        "size": 2125312,
+        "sha256": "d64e1c1efa76cefaac1f676bd865bd0064f4e30456982dd8d86a785ba55dffa9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Data.dll.gz",
+        "packed_size": 735201,
+        "packed_sha256": "aa3288e6093354e283bf0edf188a83abc2c8ac9ee425c873a104c4f766fb4dcb"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Drawing.dll",
+        "size": 489984,
+        "sha256": "4a2dc10ccb21d4b596a6f7b09a26f7cff463a35ef4e8f1678d56ebba1b8bfe59",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Drawing.dll.gz",
+        "packed_size": 181757,
+        "packed_sha256": "de039f2106fb863f8b7e6568bc26311a017b617bcaf402da2c49660c42b64d6d"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.EnterpriseServices.dll",
+        "size": 44544,
+        "sha256": "7e168abf96d06314b2b88092f2a6895a90d03c135fc49b4f8b85ef0ba48477c4",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.EnterpriseServices.dll.gz",
+        "packed_size": 17595,
+        "packed_sha256": "4b2e9b80c315c68617e228ae7f934f796d889c69c96e9fd312537bab744546cf"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.IO.Compression.FileSystem.dll",
+        "size": 18432,
+        "sha256": "8a720b1831a1b299bf0405085dc3f8e29f23827440bc3e29c3c69f75613750d2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.IO.Compression.FileSystem.dll.gz",
+        "packed_size": 6220,
+        "packed_sha256": "b58761f264e0d786be6b62d163dc46d231f184ece0fb15897441a5f7662b4bf5"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.IO.Compression.dll",
+        "size": 114688,
+        "sha256": "35a51970b34aaeed585ca1cf8e5052ebcc61ba45ef579b69980f07bebae095a7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.IO.Compression.dll.gz",
+        "packed_size": 50922,
+        "packed_sha256": "5b1cbeaceba479ac715b29800c27c063305d35ce339c99a9f871fae781b50dc4"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Net.Http.dll",
+        "size": 122880,
+        "sha256": "22141b322212ccf6c68c8f5bca94def7dceade114cd600aae6a074fb9b54e295",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Net.Http.dll.gz",
+        "packed_size": 53099,
+        "packed_sha256": "e2059895aa5e2206b233dd2d9f37b7977c7d45ebc12aa2732843b4c2385844ac"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Numerics.dll",
+        "size": 119296,
+        "sha256": "12310ac4c85d0b80b7b4153d44408da30b892949a165ea9df561b6ca4217353b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Numerics.dll.gz",
+        "packed_size": 42860,
+        "packed_sha256": "779a14d15c3088c2b6c08daef23ca7ea73e8f3eade0cecf13b4024fa8a7cfd0a"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Runtime.Serialization.dll",
+        "size": 934400,
+        "sha256": "dee0ded8a333aec2d24d4bd4e62f8a8ef5d2eeb5bf3ac3a7e7b0740b59c35b79",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Runtime.Serialization.dll.gz",
+        "packed_size": 306080,
+        "packed_sha256": "142a0a8032978de566bad857015611831205f1ec8025adfbf5080a72153ee41a"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Runtime.dll",
+        "size": 12288,
+        "sha256": "e0a7334b7ba419aaab6bd3bb6992d693e689341a9178172c9bf99c2aa6a085bd",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Runtime.dll.gz",
+        "packed_size": 4394,
+        "packed_sha256": "cecf369469ab30c96fe25141af634e3b9f3a517b5c05dfd74c3962b9b7ed0e8f"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Security.dll",
+        "size": 320000,
+        "sha256": "4a4b55aeb7221d932e5321c91827057de164be5a5996ec6998dfe773392c54bf",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Security.dll.gz",
+        "packed_size": 121120,
+        "packed_sha256": "d9b17065d2bd8a587f2b7bd40f8a97c42921383689a42390d0cb12c0b112d3be"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.ServiceModel.Internals.dll",
+        "size": 215040,
+        "sha256": "33ec33c70fdf85306994e34670fa2db73b66ed2b465840b25d8f05cd33b1545f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.ServiceModel.Internals.dll.gz",
+        "packed_size": 83836,
+        "packed_sha256": "d874afaca87829a458cbc08dd151c724a49b4c880e8405fc91d028d53d089369"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Transactions.dll",
+        "size": 35328,
+        "sha256": "0f3c1aae9dd7f00e95c6ddc476b20039c4f7f7801cfbc3918afd8faf52e51c12",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Transactions.dll.gz",
+        "packed_size": 13338,
+        "packed_sha256": "fbc3fa3d9618cd8984c32c8ab570bdbb6dd607117f76d4d5637c735394002969"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Xml.Linq.dll",
+        "size": 136704,
+        "sha256": "70818c103493641ca927d989603cdbf53f18bb4e260675d291fa88a79e492fcf",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Xml.Linq.dll.gz",
+        "packed_size": 54574,
+        "packed_sha256": "abeeaa47ad4ae9d450991dede3d6aac88fbfdce13a9cf004445972a87093d19c"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.Xml.dll",
+        "size": 3160064,
+        "sha256": "a6849bf3dd8b0a52d6d9979635de12fb5440ebc26e28dcf3ca854bfe4ecf07fd",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.Xml.dll.gz",
+        "packed_size": 1059396,
+        "packed_sha256": "64f9c3ee2368b1b933cb338081fe13a6646f7ee8bf0363cfaf231fe5c5855caa"
+      },
+      {
+        "path": "Dustwake_Data/Managed/System.dll",
+        "size": 2641920,
+        "sha256": "7055157121382c62e458e4e3cce81642af9c17ff7a55d0f5779dc2f54f8d4643",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/System.dll.gz",
+        "packed_size": 1009505,
+        "packed_sha256": "e6357c93a915cde7b3d9db41daefc6534901218edb74d41d0ef9c8c98fb32532"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.AI.Navigation.dll",
+        "size": 29696,
+        "sha256": "d9ecd68a73c643a414ea6ca511950844c116e20e7ea68bc6225d3007764a7ff9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.AI.Navigation.dll.gz",
+        "packed_size": 13556,
+        "packed_sha256": "2379065596afcb2d018f507fb2cad02a09e1c149a0be0dd8b4e1bdd3cf75f277"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.Burst.Unsafe.dll",
+        "size": 5632,
+        "sha256": "9d9c1ff52411decbee5d9f0d1cd61ebeaa222077aa77a52101ea3debafae98e2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.Burst.Unsafe.dll.gz",
+        "packed_size": 2095,
+        "packed_sha256": "dfa5f8ef4aaa339b6cf587b66e52e0261d287e42ace1d7c8fae1b9441717d941"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.Burst.dll",
+        "size": 296960,
+        "sha256": "394e9959337e4badebe0ccbc87f55c37a731167a7ca2e02bc2f82a8fb117f071",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.Burst.dll.gz",
+        "packed_size": 91357,
+        "packed_sha256": "8b8cec31d184d70947b9d4e9f2c5cdb17e3dfe8f102d42725605253528ae535b"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll",
+        "size": 5120,
+        "sha256": "ff50383f807f9692e4913b97e47d86fefcb8faa33d6d48cd3e3fd6fc7ffb448d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll.gz",
+        "packed_size": 2057,
+        "packed_sha256": "6af36747176285ba446cf801adaa4798ab223db36ca5f989a6607e1801d0dd06"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.Collections.dll",
+        "size": 432128,
+        "sha256": "dac849037edd6d06082d5eebb28e52776cca985a6d40d8906a1d4ad90caeb97c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.Collections.dll.gz",
+        "packed_size": 145046,
+        "packed_sha256": "14f820ffc09e09dc14dfd7a86a3738cebbb217030e7e2d3287e3bda006272d27"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.InputSystem.ForUI.dll",
+        "size": 15360,
+        "sha256": "44a5b1908a84706f30607f1d918772fbf149fc84581025e10dc7edac939e3d05",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.InputSystem.ForUI.dll.gz",
+        "packed_size": 7093,
+        "packed_sha256": "7b822dfcf1bc470711357668640f53e46f2c8e997cf404969b4cb78229f62483"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.InputSystem.dll",
+        "size": 1095680,
+        "sha256": "90678e5367c6266d7a89a748778233e2764927c0a4e13db40c6c7ea7a5a92f7b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.InputSystem.dll.gz",
+        "packed_size": 367355,
+        "packed_sha256": "dc90bfe67e2d2049096848febb37b1aa92578c6bc20c61f102088c1ebab0bd8a"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.InternalAPIEngineBridge.004.dll",
+        "size": 4096,
+        "sha256": "bdeed37fd61f473c021fd1be6d43dd79608d92fd80d1f97b6b616df1f3de09d8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.InternalAPIEngineBridge.004.dll.gz",
+        "packed_size": 1460,
+        "packed_sha256": "a6a3cc9772d8551d55c68d4853b31a5b895db00ea6da958729fe7fd8547570b4"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.Mathematics.dll",
+        "size": 737280,
+        "sha256": "b1a7035d5af7b97c61c489397526a38e406f50295cce69170dcf0ea624afbec4",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.Mathematics.dll.gz",
+        "packed_size": 200359,
+        "packed_sha256": "ef3a4d95b8b091d6360a7799e742052eba41dd9e02569521af9cf231bba59a23"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.Multiplayer.Center.Common.dll",
+        "size": 8704,
+        "sha256": "354e7b8b730566a93ec7bc33b9bd32d64ff96ac1182129394e0352a83d3f0cef",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.Multiplayer.Center.Common.dll.gz",
+        "packed_size": 3639,
+        "packed_sha256": "d1c5530517c1fcb91ec0d6baafbb6944213dee2ffcd62864a82d4f282e7313c2"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.Netcode.Runtime.dll",
+        "size": 608768,
+        "sha256": "d55083677ea00e45127d4ff8692d2e2f7439c1c50099d36f46d18b6be0a947fb",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.Netcode.Runtime.dll.gz",
+        "packed_size": 224785,
+        "packed_sha256": "bfd380b0f0cd0129b41525c8ed5d2d4d7fb4a8b0a39746cd755aceca037b5001"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.Networking.Transport.dll",
+        "size": 221184,
+        "sha256": "ff5e8f0fadc1343fb19afdfcfb6a0e39f2a5a690e21191b0996962431a38f28e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.Networking.Transport.dll.gz",
+        "packed_size": 93806,
+        "packed_sha256": "ae0176eb74642d588521ad1bcc22a469406ea1b3b4e4d6ee0fbe8a9c0852d74a"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll",
+        "size": 7680,
+        "sha256": "46f281056b5ffc3f9a650448a5b50180e6704ae70328fcd0c72bce2191403bce",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll.gz",
+        "packed_size": 3169,
+        "packed_sha256": "ed325f744622b857fc5d328a849851efa1792867dd3027def86f420c097e032a"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.dll",
+        "size": 4608,
+        "sha256": "2197d4d3168081ac89653e0d372995a4fd48936c0c17a45a7d513ca3c083d880",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.dll.gz",
+        "packed_size": 1611,
+        "packed_sha256": "88a9beb772d862255be051dee8eac1d67a932dbf74b6223be01d09a442f953fe"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll",
+        "size": 1139712,
+        "sha256": "8468e428c5168ef49b2ac1193f58701e2c860c5faddd3ce25219fe97a567b3ce",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll.gz",
+        "packed_size": 520450,
+        "packed_sha256": "9adbd2a7530f9e192bc3ef936fd9f669d1b21d5df3f473d3d0266206d022f9cd"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll",
+        "size": 3584,
+        "sha256": "397e44167d7aff84263f00b614267a9ce96ec5901e607b3c150f5ebe24936814",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll.gz",
+        "packed_size": 1181,
+        "packed_sha256": "43c095eddce307649e3bedbcd7748eb0751fcd56a074f1fca7af1626c6364301"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.dll",
+        "size": 220160,
+        "sha256": "a396445806af590fc2acc1ee5b3b315a587cbfaae1e88945144fd5ba6c7ee183",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.dll.gz",
+        "packed_size": 92077,
+        "packed_sha256": "aa59b537787a5852cf2f8de77a4c12607dac217f75da7f6d1426b2cfc73976c2"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll",
+        "size": 3584,
+        "sha256": "33dea4061adc1f065d0c921de418ceb7d11abea6051cd886e3b335f5cbb1cf4a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll.gz",
+        "packed_size": 1193,
+        "packed_sha256": "ec6e0573c2e9f11aea30a6a1617bc0289ac1bfd70b02d8f062251855f1c6f848"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.RenderPipelines.Universal.2D.Runtime.dll",
+        "size": 221696,
+        "sha256": "d761a54f3f2565fcb6c152230cc94af0d83ba5271560ad2a0d0bf50f9ea6fdcc",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.RenderPipelines.Universal.2D.Runtime.dll.gz",
+        "packed_size": 94912,
+        "packed_sha256": "ced37b5df6754ebd83e50d82bce92d21659002c92919c1f88948782ce3888589"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll",
+        "size": 4096,
+        "sha256": "d07382f6c2b2d0ff7a4a0400bf439e6562f72cf66b9d6de78e1029e42570a611",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll.gz",
+        "packed_size": 1597,
+        "packed_sha256": "4986f1c89d5ca9832249db117f28b890c7b27cb0cb1eb4e5ec41fa61f8f2d035"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll",
+        "size": 714752,
+        "sha256": "014271a8fbeaa022881ab27a87e50ffc2fe9ac4fc283da4fa0ab4b946bebb905",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll.gz",
+        "packed_size": 268468,
+        "packed_sha256": "d63d649c42079f9a3ea93a4976faddd1e6c6be547349d9663264b974bd1c1aa0"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll",
+        "size": 3584,
+        "sha256": "78d357c76af1d86720c45143a7a789e797bef1ade573c333002bc5c01d88a1b2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll.gz",
+        "packed_size": 1185,
+        "packed_sha256": "04cfbd93b6164ff74718cd639e384f735c79ea805c122f855ab115faf72830fd"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.TextMeshPro.dll",
+        "size": 438784,
+        "sha256": "8322768a2ec0358618a20ae8b8de60300d6e06fb90de7ae475f3ff1384420732",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.TextMeshPro.dll.gz",
+        "packed_size": 159096,
+        "packed_sha256": "c0dd1797046aee0e465d85dae4ae02b3f9f21dbd206354ea85193768e2cf0254"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.Timeline.dll",
+        "size": 121856,
+        "sha256": "5e5d4b17a851ae2ec725bf2346a1c71a5b926b04efb1eaf00ae315764312e352",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.Timeline.dll.gz",
+        "packed_size": 54279,
+        "packed_sha256": "c07285167cb3e4618781def16c6bba6c0bc8ac0d2a52d359f5be84fd314b0930"
+      },
+      {
+        "path": "Dustwake_Data/Managed/Unity.UnifiedRayTracing.Runtime.dll",
+        "size": 91136,
+        "sha256": "47d9f78ee10adb2cc14c12d0e817b9cbda50ad9d95ebddab3d9625d58f552e51",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/Unity.UnifiedRayTracing.Runtime.dll.gz",
+        "packed_size": 38287,
+        "packed_sha256": "733ff59c8e047ad63725ba056d634e4108b24ebfc4eaeb052be9ee91d8a32a21"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.AIModule.dll",
+        "size": 77224,
+        "sha256": "c3cba8731f92df23549349976c93fe67ea9a577591b68253cd2f2b0c4a1d7d03",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.AIModule.dll.gz",
+        "packed_size": 31874,
+        "packed_sha256": "b3a94829275fa42e818daa32a0874ed1ad5aeff7f78f43043145fb50903de714"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.AMDModule.dll",
+        "size": 21936,
+        "sha256": "bf619f819286716147accf47e1ab30da747f8fb28a09382e82d3dfc4182f4bdd",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.AMDModule.dll.gz",
+        "packed_size": 13347,
+        "packed_sha256": "65da9e5ac5cd476dc356f93924f262b1e1f5855bd42ab6cf2d9c4de293c01f41"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.ARModule.dll",
+        "size": 25512,
+        "sha256": "07bfdce91e0c32e309570d6bc6697ce5f3da732357d5e66258684922f9adda77",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.ARModule.dll.gz",
+        "packed_size": 12842,
+        "packed_sha256": "895dc99af713a58d74f5946f60d13861ff8dc5dc73e7267b8456614cc765670c"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.AccessibilityModule.dll",
+        "size": 51112,
+        "sha256": "e6857e9d4c98ee878e69d1e184b7545b038831d87e67a02d35d4cccd805e50e5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.AccessibilityModule.dll.gz",
+        "packed_size": 25189,
+        "packed_sha256": "7cb663eae868be662f1d2dcbcfab770bed28c7a56966c91a2241572e0a099953"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll",
+        "size": 125352,
+        "sha256": "3a5d29ae66bed028d96d6b41004e413c3c6bedd5a7bc4e420bb7ce5c9528afd1",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll.gz",
+        "packed_size": 50983,
+        "packed_sha256": "688fd931fa05ff47dd5eb343c67801a4cbbac11e758b7bceab0d1ff239e7fc87"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.AndroidJNIModule.dll",
+        "size": 121776,
+        "sha256": "e9ddcd659e0542fe1274935d07a63bc45542a5a425a57183849ccb7777e4f579",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.AndroidJNIModule.dll.gz",
+        "packed_size": 46269,
+        "packed_sha256": "43f4946858ba888b7a5e90298eb3a03ecfdb0750bab211fc7dc752555afce1fa"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.AnimationModule.dll",
+        "size": 225704,
+        "sha256": "d701718ee0be472ddf05cac7d5cc295df0df42c3306125c5fa370a7a3e5c813b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.AnimationModule.dll.gz",
+        "packed_size": 75327,
+        "packed_sha256": "aea3e9ccc6095707605f54be803fd997cea719da484c74c43dfb5159da1f0e40"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.AssetBundleModule.dll",
+        "size": 41896,
+        "sha256": "45624347726856888b430b2c80a0b370376b3176cadc758f8942bf0b310c9e45",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.AssetBundleModule.dll.gz",
+        "packed_size": 18808,
+        "packed_sha256": "2e062e16815abc4701385fe4b00708b73875c89a269c0e8b74e2cc8043e393e1"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.AudioModule.dll",
+        "size": 142760,
+        "sha256": "b920aebf606d712bb9c1682e15972c32e547b1b46376d2f13ea54f0cd8b04773",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.AudioModule.dll.gz",
+        "packed_size": 54759,
+        "packed_sha256": "2e4725f4aebb2c8b411091b0e751614358b5bf7912a628f6d0fe5cfd0750e910"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.ClothModule.dll",
+        "size": 36264,
+        "sha256": "3e542e607f835fa5014aec5c2a5f0905ff1534cfe1094e3f366d5da326ecff5a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.ClothModule.dll.gz",
+        "packed_size": 16185,
+        "packed_sha256": "0e4b68ddb9e89d7b78210c7d00e9ec9460958e0a947579ca95f6b6b8eb9dcceb"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.ClusterInputModule.dll",
+        "size": 28072,
+        "sha256": "4f00702357c02a3143b81447cb7622981906ebc86b75b8a6674ae63a7c4922fc",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.ClusterInputModule.dll.gz",
+        "packed_size": 13577,
+        "packed_sha256": "4ac306ccc18a05f64392da7ac8874b0d4fee5aceabad83ebe12506dfa9bc6bf1"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+        "size": 26544,
+        "sha256": "98273bbb3a69fb307ed42f8f77d879848c1dac3de22318ec74536160e339d2c7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.ClusterRendererModule.dll.gz",
+        "packed_size": 13065,
+        "packed_sha256": "2332e8249d75c1a28530374898e94309573de65590ca7cf5872a6ddb91329e7d"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.ContentLoadModule.dll",
+        "size": 32680,
+        "sha256": "c6e7bacad81b76bbb658fd296f4aceaffb0581c3c7399292b0520dc9e2bab4a0",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.ContentLoadModule.dll.gz",
+        "packed_size": 15663,
+        "packed_sha256": "9b5f04cbfd6b022994dc6dd2d0082d00699234b35b03cb0d5f4b22cedb9194fe"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.CoreModule.dll",
+        "size": 1986480,
+        "sha256": "81f928bc6520b3675be152de02841933d0387e17091daecde9b2b1dd915aeea7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.CoreModule.dll.gz",
+        "packed_size": 620254,
+        "packed_sha256": "e1d2402efb1dce9607e6eac2cd126ad318a9348a581d19063b239951ca86a416"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.CrashReportingModule.dll",
+        "size": 26536,
+        "sha256": "290cd24d34323d48fc5b7168c475a4f12355c728abe0e259eae3eedf9364a6a8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.CrashReportingModule.dll.gz",
+        "packed_size": 13190,
+        "packed_sha256": "aed1baf0e3d756acf2608888c58f3e6ab3a1d2197aa06271979242349e51b96a"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.DSPGraphModule.dll",
+        "size": 31656,
+        "sha256": "a0836bb9ef494870ed8565442512da1c99eb5cecd5afdbf194665e02d2643c90",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.DSPGraphModule.dll.gz",
+        "packed_size": 14798,
+        "packed_sha256": "e4c0d6857d3f5012d469d13a975a670d5e43b660b1cd7020285d8a9d0b0b67d1"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.DirectorModule.dll",
+        "size": 41904,
+        "sha256": "62301811401bbb05d54f2a1a708b5324361735d80084280f20db076fc0879c8b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.DirectorModule.dll.gz",
+        "packed_size": 19851,
+        "packed_sha256": "3849b701d883a4f195adde77d9a185eaae0c76697de601130e907332d86263cf"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.GIModule.dll",
+        "size": 24496,
+        "sha256": "b81c97e68a3ce8998b9c05050b3002d33157183aa36dd161662388a80a064abe",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.GIModule.dll.gz",
+        "packed_size": 12219,
+        "packed_sha256": "af6464ad8f0469eacd171dfed3219536ceed90e0761f945944a0f0576f793b0c"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.GameCenterModule.dll",
+        "size": 45992,
+        "sha256": "21e56dc6ce27b85d07cdf3d19547f8a395777164e29c021fefa017e2396d1a3d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.GameCenterModule.dll.gz",
+        "packed_size": 21355,
+        "packed_sha256": "be16dcfaef7c73a1bb00310672eaf1e685dc6de220c69960af8c9aefd77b3f2d"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
+        "size": 14248,
+        "sha256": "15503282e11d35e3266242a432d1a355167281abef7e3ddedc1bc799df1b4bdf",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll.gz",
+        "packed_size": 9255,
+        "packed_sha256": "84ffa220f1a32024d91e6fb314c91408aefc09dc717cd618b4d0d2d8904f7830"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.GridModule.dll",
+        "size": 30632,
+        "sha256": "60291ba3c56c69aee30dab6a747cc1262b7da14425c01ffd7b17c021396effe3",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.GridModule.dll.gz",
+        "packed_size": 14484,
+        "packed_sha256": "f24e2ddfd8b7f305c781d86f36f8164a38cd1024bee7ae86ba01ebd74275b719"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.HierarchyCoreModule.dll",
+        "size": 109488,
+        "sha256": "ca5293594d634b4ee3497c75fa949ebcb0de0a6940dc526f44e303186a16c5f5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.HierarchyCoreModule.dll.gz",
+        "packed_size": 43914,
+        "packed_sha256": "fb73c35d72be93360059ccfae0895d7d803218f47b745bbbf0fe805e8f7c49a9"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.HierarchyModule.dll",
+        "size": 102320,
+        "sha256": "a4d4fa57ad6877d44c0310c4ab56ecfd453574058bd4ee46cc58b6008cceb150",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.HierarchyModule.dll.gz",
+        "packed_size": 48157,
+        "packed_sha256": "221f2d15c1ea11fbf0737fb6276038e3c937fba12dd8e773c296652ecd21c157"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.HotReloadModule.dll",
+        "size": 24496,
+        "sha256": "f251202852fd2a499b3d54f5fbaf66027dccf42dabf487a528925d88c92985a5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.HotReloadModule.dll.gz",
+        "packed_size": 12221,
+        "packed_sha256": "a3fdf38e2a06356e3c6e22c191c999045d1827ec8b7fa5071faa13a3b7e2f1e7"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.IMGUIModule.dll",
+        "size": 214440,
+        "sha256": "368de8cacf9c76b8cbe40be64f220b2c392f3a9a86e042809db26bfab3f82ce8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.IMGUIModule.dll.gz",
+        "packed_size": 85255,
+        "packed_sha256": "7520b576377d1b24ba24f39d69b98fe8a5df7642b3c84d902300b64478feff9e"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.IdentifiersModule.dll",
+        "size": 16808,
+        "sha256": "8a7d87a9e6b8988da5a5c178a8228e6d1f3dad10820b076cba41002e2d9de28f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.IdentifiersModule.dll.gz",
+        "packed_size": 10520,
+        "packed_sha256": "078a398eb0261c5e20f5ce3baa6e2192809370d6aaad5438425edfc77c2bd4df"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.ImageConversionModule.dll",
+        "size": 31152,
+        "sha256": "7a3a43b13495c2b0ea7099ab91b2eb5e98e709d307b31baebe3fa652a234cfe6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.ImageConversionModule.dll.gz",
+        "packed_size": 14566,
+        "packed_sha256": "f4b2c7f63d29a32e2b1be614cc87603719738eaf034a53c555b7c63b62962016"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.InputForUIModule.dll",
+        "size": 58280,
+        "sha256": "2366a8f0fb0ed88057bc9ae5c7dc630914ebabba3b494af1d7d4094a5ea4d2d9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.InputForUIModule.dll.gz",
+        "packed_size": 29431,
+        "packed_sha256": "d67aa735e0b6bac78c34c099953abf4ae106982bf28d53735c1e8a41207b3690"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.InputLegacyModule.dll",
+        "size": 45480,
+        "sha256": "b9fe35900a0540996e12edd297a0174fca0148fea07be3a26e7459fb085783b2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.InputLegacyModule.dll.gz",
+        "packed_size": 21350,
+        "packed_sha256": "46d33c41982ea7888aa5c546178a0ceee9444e4d5df7a14bb5ae468af275eaeb"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.InputModule.dll",
+        "size": 28584,
+        "sha256": "282b96d614c4a1cde3ac943d3036b6d48a9784655f82cf05e0411579d1ae18f6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.InputModule.dll.gz",
+        "packed_size": 14290,
+        "packed_sha256": "4b3f143b580ec7206c0384370c3fab3015b37f4cc67c73b0e1c8a98f353e4883"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.InsightsModule.dll",
+        "size": 14248,
+        "sha256": "e87631a341c5b950c9dad37d0bf0690e8449a787abad5d9b6bec596d2ed162d8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.InsightsModule.dll.gz",
+        "packed_size": 9208,
+        "packed_sha256": "b94785ecfdd54b2e5cd04598ce75f3545841f0445b9e1fa01e98c7ffb5221586"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+        "size": 27048,
+        "sha256": "f6b0977b4edd4788ef6016110680e6d44e2bc2c0f1c6641e14f7579887100eb3",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.JSONSerializeModule.dll.gz",
+        "packed_size": 13705,
+        "packed_sha256": "26a39c25b39ad3eeca2719adbee40ed47d81c3dafdcdd95ef9939a65213aff10"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.LocalizationModule.dll",
+        "size": 27056,
+        "sha256": "340a3f8fa0b3259b0b7591f5abf93ce2628fa537ad55086ff092984c0c8f4f1f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.LocalizationModule.dll.gz",
+        "packed_size": 13397,
+        "packed_sha256": "01e507d92e7e910f6a0fe45e76558a2d8540814f3a6102fcc2cb051cc01e3190"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.MarshallingModule.dll",
+        "size": 83888,
+        "sha256": "7b6485dfcda685e0ce1688e7e5777076b17c1204045257c6c9a73f002cb73839",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.MarshallingModule.dll.gz",
+        "packed_size": 29274,
+        "packed_sha256": "aaeedff41024b0bbfde5637a84229143d05aaac3851f0227eba99976c54841fc"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.MultiplayerModule.dll",
+        "size": 17832,
+        "sha256": "5d3f75fdb4075cc02b07fed5ab55e2afe07e714427aa5e0a447bd50cf7710f38",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.MultiplayerModule.dll.gz",
+        "packed_size": 11088,
+        "packed_sha256": "26df030341e2bbb31308516d316f6428454fb022e231eaa69f17a06be04764eb"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.NVIDIAModule.dll",
+        "size": 40872,
+        "sha256": "a285598d540d904c5f40c8eea93c05a60b18363f5e6a929076ed2d646349f317",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.NVIDIAModule.dll.gz",
+        "packed_size": 19785,
+        "packed_sha256": "2387c0cf0335932c23b4da5a727b226dab24708e7296df520a0223366e923cd4"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+        "size": 172456,
+        "sha256": "749ca609a16aac93d32473b84b77231031b49e5d91fa8696dcc2931c5ee09e55",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.ParticleSystemModule.dll.gz",
+        "packed_size": 62172,
+        "packed_sha256": "8edc2d9b2e0ebed82ebe28d4bac727d9a034254c09e791e0a5ad7294b6cbd23d"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+        "size": 25000,
+        "sha256": "70378a772896df3e0a458867d76af9a1710e334422431d5c866bdad02b810a23",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.PerformanceReportingModule.dll.gz",
+        "packed_size": 12492,
+        "packed_sha256": "7943a478142357ac2b3a70e392b64ed991906b219cc14ed198d99883296a8b37"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.Physics2DModule.dll",
+        "size": 586160,
+        "sha256": "5cb549929783cebe8c26e787c958b38a231591486c8cbd86eb9f540571ebb1ba",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.Physics2DModule.dll.gz",
+        "packed_size": 170565,
+        "packed_sha256": "e34ae475fb4e3745da46a56189174b41a3e9b6a42bcf3f6e8adfd05384c43c7c"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll",
+        "size": 14256,
+        "sha256": "05f117b90680edc35f438da4518097bd4acdf8eb086b3c11ac5fb2e9bd3a4961",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll.gz",
+        "packed_size": 9231,
+        "packed_sha256": "6e2ebc96a35e96d49f6e96fd111d31d8368833ebcbdb3517012128daf18b4072"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.PhysicsModule.dll",
+        "size": 183728,
+        "sha256": "526d1405aaf5c640363f0db62589d82df7f7e06d8476a9a9ea70426db17da9c3",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.PhysicsModule.dll.gz",
+        "packed_size": 64086,
+        "packed_sha256": "b8eaf8868307918b567418fab5779679d01776a04f6ab404b9fa171fc848bdac"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.PropertiesModule.dll",
+        "size": 134056,
+        "sha256": "dd44a65caa6dd7363882347d917cae2dab030db94cef21b261e6e9362a1a0c97",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.PropertiesModule.dll.gz",
+        "packed_size": 56396,
+        "packed_sha256": "cc32b665df34b75c29d508dee02bf67d2869c6901b1899c90c9867daea2134c7"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.RenderAs2DModule.dll",
+        "size": 25512,
+        "sha256": "d32c15b0087558aca7da95197289234e2f63fac6ef3027683a68b22390012479",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.RenderAs2DModule.dll.gz",
+        "packed_size": 12775,
+        "packed_sha256": "4a75a80c1f3af7e4e61ad643b19c96c8d84dc4dbb099c8a37ef39725179ac10b"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+        "size": 24488,
+        "sha256": "33d15e81092458bfea3631a055626e1b24a0a43bc1c58e87ae3795e7f553ec63",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll.gz",
+        "packed_size": 12249,
+        "packed_sha256": "f2d993fae4f5cd3164106965f5760424ac20e41a332d06d8a46e72a998dac3c0"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+        "size": 26536,
+        "sha256": "37f9efeb24fd2370f7253f1eb5b2c54934b2697dd70efcc6bb69b9130e70f059",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.ScreenCaptureModule.dll.gz",
+        "packed_size": 13134,
+        "packed_sha256": "2aab5a0cd0150580a307150a6f1ed09af6a550456a94cea3592b93d0d61dc3a4"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.ShaderRuntimeModule.dll",
+        "size": 25512,
+        "sha256": "384a494e405f1717c55f84e3f2fb30a6dfa12d286d039d5fef92d8314034268e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.ShaderRuntimeModule.dll.gz",
+        "packed_size": 12818,
+        "packed_sha256": "033b8478b1b85f9157d04df0bb54637b450a7c7e1a2fb7bd24b491db2e14ca36"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll",
+        "size": 24496,
+        "sha256": "bbe4dade6e39d5e44edb4748617a5ef3c55428212f8f2e7785164cb99d428977",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll.gz",
+        "packed_size": 12239,
+        "packed_sha256": "a00dbb674e313819d2fa22cabb44351f1f901bb9a9263d11713b1a104cf5529a"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.SharedInternalsModule.dll",
+        "size": 38312,
+        "sha256": "115a841f0728149cc87cbc8a9ac164bdca7fdf764d6642f5476c938bf0c92da4",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.SharedInternalsModule.dll.gz",
+        "packed_size": 17924,
+        "packed_sha256": "24285f8e5cb32e649cf7a77037899cb83ad1861821df1a0541124cac78e27ec5"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+        "size": 28584,
+        "sha256": "33d90becbba01c31bfb0168a54c223cedf7b52af6b27e15f1800e0c5e1706f89",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.SpriteMaskModule.dll.gz",
+        "packed_size": 13715,
+        "packed_sha256": "c59c5390b06cc0ed73d86c7b328705c01eadee4bebd4de00c7d55b33a56a9944"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+        "size": 32680,
+        "sha256": "86f0964976d5241a87ed07e33530e7c38a68571a0dd6394eb3bc3cee67fffc76",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.SpriteShapeModule.dll.gz",
+        "packed_size": 15713,
+        "packed_sha256": "3abaab5025fa2152904900fe87bfafd360493240d02c71677d9252542f0ee9ce"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.StreamingModule.dll",
+        "size": 26024,
+        "sha256": "704af8eadd7fcc1072b598432759ad37dd61c071f2f5071462b5bf4401425a1e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.StreamingModule.dll.gz",
+        "packed_size": 12854,
+        "packed_sha256": "f7516c764a0dd35399f663a6e72f63519624522740b2c5d8e4423b0f1dde7549"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.SubstanceModule.dll",
+        "size": 29096,
+        "sha256": "24dab4e4b7e6fd0493cde46117cf99de2a15fff5c6ec500ef310f2d82ae2ef75",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.SubstanceModule.dll.gz",
+        "packed_size": 14541,
+        "packed_sha256": "2c02da5d8c13fc4b3ab66f732adfe941fddd3a17450ed219320831eb4f41aaf2"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.SubsystemsModule.dll",
+        "size": 42408,
+        "sha256": "7dcdd4f15f2df4461d985702bfccca4be67556d3c30d82e4c2847298c643f9d3",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.SubsystemsModule.dll.gz",
+        "packed_size": 20001,
+        "packed_sha256": "06ed20835f9f8e98958751b94a8f183c7cb6a04d94d619ccded68d4a8a4c4aa8"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.TLSModule.dll",
+        "size": 32168,
+        "sha256": "e1b03b3515c9a939039322aa3a9a9c014243bb114f7ff0e1c6c01c878f800061",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.TLSModule.dll.gz",
+        "packed_size": 15158,
+        "packed_sha256": "e391f88067cca258293b27c658aae0bcc2f0ceb55c24def0630b32a19d98d478"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.TerrainModule.dll",
+        "size": 134056,
+        "sha256": "c06bde5462ce11c0faeee7e3c37d9aaedd4cf99ee834bbbf40fa6c6a65686026",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.TerrainModule.dll.gz",
+        "packed_size": 51303,
+        "packed_sha256": "2795b75ddad1a08b9dafefa7c6d55101d320ef45d1457619918f9e18a786e89e"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+        "size": 25512,
+        "sha256": "44604aa411d91a383087451f7e843aaae4dbd89690a18f366aea8a584786d55c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.TerrainPhysicsModule.dll.gz",
+        "packed_size": 12851,
+        "packed_sha256": "045685396c4aa858db84d60d4d4eac29a6ee2ba97f27638d3ae125ef4c347c9d"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
+        "size": 91560,
+        "sha256": "b1704396ba698f3fec00f6af06b8dfd1f4fb13e10e0a1fb9a6bcd71877372422",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll.gz",
+        "packed_size": 33960,
+        "packed_sha256": "0aaacfb45c257071a7e97ce8df4df78d594dab8a31917a3093dc2804ca0c3f45"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
+        "size": 334768,
+        "sha256": "1f4a94d1a5705299f1568ab769250265dd08399b75db5ff65919698228b606d2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll.gz",
+        "packed_size": 136378,
+        "packed_sha256": "79bf0a9dbe5f47f6e0152bcfa44c3a3b2927e69e0ca31838384cb6d898739b70"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.TextRenderingModule.dll",
+        "size": 39336,
+        "sha256": "e63f0e987557f7f5d88f6cadd8ab875090aea8a56dd5b430966a4ce4a5a09d10",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.TextRenderingModule.dll.gz",
+        "packed_size": 19805,
+        "packed_sha256": "e970a36a10834a6426ed3433626fa96feb7740ebe0cf8c8d684d49c5dacec7b1"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.TilemapModule.dll",
+        "size": 58792,
+        "sha256": "6962b609b3fb6e52d576322c394d59f8242baf5ad9239ec45e616380d4db2a17",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.TilemapModule.dll.gz",
+        "packed_size": 25091,
+        "packed_sha256": "069fc6daf3c3a231b4fda908d3c03049ab9f580529dedc386ec19c645f6cfcb3"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UI.dll",
+        "size": 263680,
+        "sha256": "7073cb276eb6df9fe02d36ee5f828e34239b219fa09fbe097bb98a47ae16f61b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UI.dll.gz",
+        "packed_size": 110791,
+        "packed_sha256": "3a685b97ca073b7cbe10586db7784ff2d962a78262a4e4d5e76b780f5695b36c"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UIElementsModule.dll",
+        "size": 2461616,
+        "sha256": "d98469a798fbfb455eb60ac9862dc9be83458d92a7cdbdf5b6422be510eeba3d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UIElementsModule.dll.gz",
+        "packed_size": 894344,
+        "packed_sha256": "bec63c39aac1d82c6f876b8415f355cf3ff728694b7a65fbcf60a50fdf111e39"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UIModule.dll",
+        "size": 50088,
+        "sha256": "e7e81da1f581029f61a803186e04a4afd1ea1d4a33be59d23e74910f8143127d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UIModule.dll.gz",
+        "packed_size": 22231,
+        "packed_sha256": "790e604d1c7f536309ec06f34b254276d8f3d23d041888f621235e7d2cf21d72"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UmbraModule.dll",
+        "size": 24488,
+        "sha256": "c367ec727bd5d42272898a17b25627543933563486dd504674b46c70e56acd41",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UmbraModule.dll.gz",
+        "packed_size": 12218,
+        "packed_sha256": "1475c0486f419c73b0c54125abd7abe8e14ecef4b3aecb9d19d5966ec6a289a4"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
+        "size": 35760,
+        "sha256": "1f59b0ad59583d5ef355cb024b36a843f7c245281868ad5773fe8d4d0f65eda6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll.gz",
+        "packed_size": 16923,
+        "packed_sha256": "4f3a135f410540703c467e8226594caf11d5e82266d9537576a3a761f6319aec"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+        "size": 60840,
+        "sha256": "814e3b316a19b5d8cae9231e891fbf997711bc706116fa7091c6b4ffa2ffde83",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UnityAnalyticsModule.dll.gz",
+        "packed_size": 25027,
+        "packed_sha256": "b286354e32f6260b321d3dbdb186c99c7dcaf99aad53214d983e7d9b0bc4464e"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UnityConnectModule.dll",
+        "size": 27560,
+        "sha256": "9de930db610bd3c1f4e5ea9a9c3c8e36357def0a54c3dc0bdde67213f829ba8c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UnityConnectModule.dll.gz",
+        "packed_size": 13516,
+        "packed_sha256": "55d27cdddd0195301d0d95e930c03dafbe0d638a72b8a56161ef2a557bfc2e1f"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UnityConsentModule.dll",
+        "size": 16296,
+        "sha256": "6661c282fdebf9d5daf4ab1fb5cf1ac2df30607d9f9c7c7d421c283f996afd39",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UnityConsentModule.dll.gz",
+        "packed_size": 10217,
+        "packed_sha256": "5b0136cf88fd9aaae71f8ffeeeac1043b9baa35fa18fc5e5349a568d29a75212"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UnityCurlModule.dll",
+        "size": 26032,
+        "sha256": "aa365e7d4abacfee9e048b9b5d2c4b4e69fad7c179c1658e31bc2e6e7b7c3001",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UnityCurlModule.dll.gz",
+        "packed_size": 13125,
+        "packed_sha256": "be1f9d7130909e93813fbf683b7ae34a81dc4d62f9b92d64338d6262ab0f547a"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+        "size": 28592,
+        "sha256": "5fb31f1a7d81678e58aabafd4bdfea8f3b492f551ec0442232a297ebd8651035",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll.gz",
+        "packed_size": 14088,
+        "packed_sha256": "33e58d57437cdfa5d558e53de143fca9d6a2957d06a2c1ab1dbe222bc1a3bf09"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+        "size": 28592,
+        "sha256": "d8e73f22d1d6a2ef4f7f250fcbb9193afcbd4e5ad99f5315866aad3ecbf6bec4",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll.gz",
+        "packed_size": 14115,
+        "packed_sha256": "b8f2ba7d3a88bb7dc14d6a1dee2124b6e4bcf85be9cedf7ebe71a24991d15f55"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+        "size": 70064,
+        "sha256": "40010042d476c3db358bad5a46f232919f36f8bd4196476cbf5d9f49af73e48b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UnityWebRequestModule.dll.gz",
+        "packed_size": 30431,
+        "packed_sha256": "ead56f747a32e62bf780a24b8ffaa3d720c27cf186042b58524ca65f76fadbcd"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+        "size": 27560,
+        "sha256": "ce73a176cf99d48328954a65e3cbb8a603e7c51b61f8573ff430db20be955c1b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll.gz",
+        "packed_size": 13786,
+        "packed_sha256": "fb5af4055a9a29e810b66fe150122f0854fea3bf4d0423492d729941a8cc206e"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+        "size": 36776,
+        "sha256": "1557951f3d37c85b9ee45ea2b61edcf88c3c85b8b3774e82cedae0d1c12c1aa6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll.gz",
+        "packed_size": 17419,
+        "packed_sha256": "71b00bc14d666ecc485a2d1d20d887de587982d402b69aee143bffef6058fc08"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.VFXModule.dll",
+        "size": 78256,
+        "sha256": "75b8e7a62a7c96920a4a7798864023250cc66c7a0d499a4d3914123fcb046e0c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.VFXModule.dll.gz",
+        "packed_size": 29998,
+        "packed_sha256": "6996c9599985d84f928ff9236eaa350a0f6594d51d6665a800d1693e18bd64e4"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.VRModule.dll",
+        "size": 31664,
+        "sha256": "33fbb452e2cba1087270e6eadbbaf07f77549b79a497def16b15b684d6b2f073",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.VRModule.dll.gz",
+        "packed_size": 15771,
+        "packed_sha256": "463e44d09fe9573958da57933dde67a8fc2bd02233aa42bfb57a81ba5f582c84"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.VectorGraphicsModule.dll",
+        "size": 257968,
+        "sha256": "2823397e765ed346c830ae231a92c535d3be933c448097e51c951f4a45e85186",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.VectorGraphicsModule.dll.gz",
+        "packed_size": 115072,
+        "packed_sha256": "54d82214e9d028856bb62ba47f5a41d4126e28c7a1642428e309b5d19eb972a1"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.VehiclesModule.dll",
+        "size": 31656,
+        "sha256": "c421442bb9235ed71ce588429f011e36ca57ad05d70d62a92828b1b29565d277",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.VehiclesModule.dll.gz",
+        "packed_size": 14641,
+        "packed_sha256": "1b5b0a9847c27e8e147d43e6affd80f287369ca500a41a70fb7b687b51c5139c"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.VideoModule.dll",
+        "size": 49072,
+        "sha256": "1a59c3a0cf1c39f49f46b543663f0854413ca211a77e200ca9c901b3d11b8bb5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.VideoModule.dll.gz",
+        "packed_size": 21593,
+        "packed_sha256": "b515c9701a4b8dda553214523ffc893b6b25af42e72c2ff67ba0b5f95f1fbcd9"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
+        "size": 42920,
+        "sha256": "5e1d5f91009ed5b16b2b4643567ee41afafc72ae8615939a033f83c9cabab017",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.VirtualTexturingModule.dll.gz",
+        "packed_size": 20538,
+        "packed_sha256": "1a7bff4663abe6aeeab49a851549617c3a7813dddf845c34752bec7f0b2b6027"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.WindModule.dll",
+        "size": 26536,
+        "sha256": "ef8866affb93cbb4e6cb3b36ee7e026ddb6ecf377419962bc8404b216f6455f7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.WindModule.dll.gz",
+        "packed_size": 12969,
+        "packed_sha256": "3ac3e4e8d53cd23ed8ef63fb26f1a3e173dd873d8da78eb1871468bfb944aef1"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.XRModule.dll",
+        "size": 88488,
+        "sha256": "4ab7d07046603cd7b84ed7ccc1656d57cc8550f74c36723b4e2636faa04f3110",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.XRModule.dll.gz",
+        "packed_size": 36140,
+        "packed_sha256": "c86f8d252a9ac700d3a27f5e5d74515f9913e8421003a632f67b5a7a1f67b65e"
+      },
+      {
+        "path": "Dustwake_Data/Managed/UnityEngine.dll",
+        "size": 197552,
+        "sha256": "b41f7c57ba072a839b696e125965465108503f6c9b53ff43cddae69106f70285",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/UnityEngine.dll.gz",
+        "packed_size": 56593,
+        "packed_sha256": "e7cd1caf43c53aea0d874ef73e35094666a86c43427354f17c5b65d20e60d9a1"
+      },
+      {
+        "path": "Dustwake_Data/Managed/com.rlabrecque.steamworks.net.dll",
+        "size": 418816,
+        "sha256": "45c47c29079a70f30cbb5259e61c68b4c44e909c1db30c865066841ec6d27a92",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/com.rlabrecque.steamworks.net.dll.gz",
+        "packed_size": 126737,
+        "packed_sha256": "320f5d5cc1e5e78e2abf978990a646cf6308e3b8e64edce399c95e0ff0d6005f"
+      },
+      {
+        "path": "Dustwake_Data/Managed/mscorlib.dll",
+        "size": 4632064,
+        "sha256": "7db77b17bc71df253de87136fb3f28162b773ba50ecde99e871c7827cab1d968",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/mscorlib.dll.gz",
+        "packed_size": 1590366,
+        "packed_sha256": "2f5e27d617620bb1a9dd7348cbb5c259665b448b93f1e1579dee9e1cdfef8e14"
+      },
+      {
+        "path": "Dustwake_Data/Managed/netstandard.dll",
+        "size": 90112,
+        "sha256": "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Managed/netstandard.dll.gz",
+        "packed_size": 25970,
+        "packed_sha256": "4219c6deea9ac490f401e3f3c3c02c23d2859d5f12981ec4efb66514b23655f1"
+      },
+      {
+        "path": "Dustwake_Data/Plugins/Steamworks.NET.txt",
+        "size": 243,
+        "sha256": "7b3c7700d161a743cee6789fbb495030b2ad909a8a53cfa6e6cf23b30ff2421e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Plugins/Steamworks.NET.txt.gz",
+        "packed_size": 170,
+        "packed_sha256": "162516191dd59049b4b0d8a7e7722e6b86fc354a36f6d5731f69b2a42618f95b"
+      },
+      {
+        "path": "Dustwake_Data/Plugins/x86_64/GPUUtilities.dll",
+        "size": 72192,
+        "sha256": "e858bf4514aca48eab762adcecaeda1edeccdddfbe97feb8e67795329b2f37d2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Plugins/x86_64/GPUUtilities.dll.gz",
+        "packed_size": 31782,
+        "packed_sha256": "2ba2bc1ea104a25d3251e087d6b3154c65700a219116c4f1361d81e10a5d4e25"
+      },
+      {
+        "path": "Dustwake_Data/Plugins/x86_64/TrueAudioNext.dll",
+        "size": 1772032,
+        "sha256": "44e94a5de6345ffb2968fb1781e7edaab3ec3d2c0854f93be0bb581b94c5d48c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Plugins/x86_64/TrueAudioNext.dll.gz",
+        "packed_size": 599487,
+        "packed_sha256": "c98665001f9dacc6a125a15f5b609a774f667dbdd046e23b8257ac349d0d24ad"
+      },
+      {
+        "path": "Dustwake_Data/Plugins/x86_64/audioplugin_phonon.dll",
+        "size": 168960,
+        "sha256": "90aa3e56f459308c4b39ff16bd87f447e8b9f3af35f23106180d0696dcd0064f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Plugins/x86_64/audioplugin_phonon.dll.gz",
+        "packed_size": 82770,
+        "packed_sha256": "adb9853bfbf9bcc09675f24f90f34910fdc5d1b9eb0cc54d286c85da9af26abe"
+      },
+      {
+        "path": "Dustwake_Data/Plugins/x86_64/lib_burst_generated.dll",
+        "size": 1059840,
+        "sha256": "940f2dde38477d7cbfbd10d6899a2b146edbf62c3550cea74f4307e47c0f683d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Plugins/x86_64/lib_burst_generated.dll.gz",
+        "packed_size": 479989,
+        "packed_sha256": "7a81251ac6de2188e050a751e253cf231a544b7c488003ca8e36a534e76328d4"
+      },
+      {
+        "path": "Dustwake_Data/Plugins/x86_64/phonon.dll",
+        "size": 52938752,
+        "sha256": "957e8667d9d5b0e532334ec744c8897c9c09c4ec895d51a4a3faa3c8b033a2af",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Plugins/x86_64/phonon.dll.gz",
+        "packed_size": 18764551,
+        "packed_sha256": "058d8615aec62f90ef2092575957468c24d815004e309b0a5bd24a0a4896a0ad"
+      },
+      {
+        "path": "Dustwake_Data/Plugins/x86_64/steam_api64.dll",
+        "size": 319128,
+        "sha256": "e6d9bafb9a41e42fba7b21553db49f8719027af3f0deb23ff86cfc44d60e776d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Plugins/x86_64/steam_api64.dll.gz",
+        "packed_size": 147170,
+        "packed_sha256": "3703b3835c81bb3f71eb8d3492ed812d96a897ea16427c5a2c06a3b83c2ec5b6"
+      },
+      {
+        "path": "Dustwake_Data/Resources/unity default resources",
+        "size": 5883716,
+        "sha256": "32b58bdb9cf090212b46a8ca7436dcdae89e4ef43e9d55a835233c21d1347734",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Resources/unity default resources.gz",
+        "packed_size": 902726,
+        "packed_sha256": "706e039e47c0691b5f3de828c2e25283488924214b31d886c012cc54c5cf7f11"
+      },
+      {
+        "path": "Dustwake_Data/Resources/unity_builtin_extra",
+        "size": 403832,
+        "sha256": "84ed33bd410403d258d88659408ffcf5e34c3c8a550535e5826cb4d1d18ac417",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/Dustwake_Data/Resources/unity_builtin_extra.gz",
+        "packed_size": 90293,
+        "packed_sha256": "5b7c187b777784b022db3996065d50cba23b2b1fe465e4930ff42b832f32c378"
+      },
+      {
+        "path": "MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
+        "size": 611248,
+        "sha256": "4d12e373c8015aea0812cb69b29085f1649bb14f1e5f4382ae94e1318997fbe0",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll.gz",
+        "packed_size": 269304,
+        "packed_sha256": "2ad463228e8b9b1dce73dd6b28d0c3e1055f03f121a105ffdd3e67713855a176"
+      },
+      {
+        "path": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+        "size": 7833008,
+        "sha256": "8e191e62d20de4626477bf1e8a48c95c75293a21cc408258bcc983c2e7020594",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll.gz",
+        "packed_size": 3133504,
+        "packed_sha256": "13f16b8c07c17e56621d82a4c40a02648463fe816cc6051bfb0dd9bec07a82c2"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/browscap.ini",
+        "size": 311984,
+        "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/browscap.ini.gz",
+        "packed_size": 35497,
+        "packed_sha256": "6834cfadd22784b090c0985f529036e2decffa3872b6d2169e21d4d03c907e07"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/config",
+        "size": 3815,
+        "sha256": "5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/config.gz",
+        "packed_size": 968,
+        "packed_sha256": "6c7f246bd290754d7d04861b32d2d915fc915620d7a18bf5457ced7a55e1ee2c"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+        "size": 60575,
+        "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx.gz",
+        "packed_size": 14233,
+        "packed_sha256": "5c48b139898b95c5d513bcfe64e1bc714ad9d1586ebe497532449878887ab545"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/2.0/machine.config",
+        "size": 29066,
+        "sha256": "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/2.0/machine.config.gz",
+        "packed_size": 4061,
+        "packed_sha256": "345a3f7e95ad89774fc093fb9e8fae44552f226ab872403a9d3b0f3e591e20ed"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/2.0/settings.map",
+        "size": 2622,
+        "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/2.0/settings.map.gz",
+        "packed_size": 669,
+        "packed_sha256": "643bac97156c0049924e1908f6adef62cbafb382ef02db59abf9b26d54b7ed8b"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/2.0/web.config",
+        "size": 11635,
+        "sha256": "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/2.0/web.config.gz",
+        "packed_size": 1965,
+        "packed_sha256": "e00c5455b3d98a09d5c9f341e44e6b9b660d8a15553de945cfb8989a287ab6c4"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
+        "size": 1605,
+        "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser.gz",
+        "packed_size": 585,
+        "packed_sha256": "038e443bbe6ef5fc355eeeced23ce9cb83cac89c9449beeddaef4f9cf8b30d97"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+        "size": 60575,
+        "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx.gz",
+        "packed_size": 14233,
+        "packed_sha256": "5c48b139898b95c5d513bcfe64e1bc714ad9d1586ebe497532449878887ab545"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/4.0/machine.config",
+        "size": 33598,
+        "sha256": "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/4.0/machine.config.gz",
+        "packed_size": 4438,
+        "packed_sha256": "96247fd6eab34d9caa933b6acc977b52710eba6209ed0056c1a3b351e1d41753"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/4.0/settings.map",
+        "size": 2622,
+        "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/4.0/settings.map.gz",
+        "packed_size": 669,
+        "packed_sha256": "8415c1d19e5ab9a78a19b3f123bc3301885440a90b950369f7845bccf0e55dd3"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/4.0/web.config",
+        "size": 18802,
+        "sha256": "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/4.0/web.config.gz",
+        "packed_size": 2787,
+        "packed_sha256": "f818b07a4f568605166ecc2f5d03e286758eddb84dae78e1890b3d8925fa7bf2"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
+        "size": 1605,
+        "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser.gz",
+        "packed_size": 585,
+        "packed_sha256": "038e443bbe6ef5fc355eeeced23ce9cb83cac89c9449beeddaef4f9cf8b30d97"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+        "size": 60575,
+        "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx.gz",
+        "packed_size": 14233,
+        "packed_sha256": "5c48b139898b95c5d513bcfe64e1bc714ad9d1586ebe497532449878887ab545"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/4.5/machine.config",
+        "size": 34056,
+        "sha256": "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/4.5/machine.config.gz",
+        "packed_size": 4498,
+        "packed_sha256": "93ccdfbbbc655773fdc27d735059df0e1066b48761c2096735a24dfe205e126f"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/4.5/settings.map",
+        "size": 2622,
+        "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/4.5/settings.map.gz",
+        "packed_size": 669,
+        "packed_sha256": "8415c1d19e5ab9a78a19b3f123bc3301885440a90b950369f7845bccf0e55dd3"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/4.5/web.config",
+        "size": 18811,
+        "sha256": "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/4.5/web.config.gz",
+        "packed_size": 2789,
+        "packed_sha256": "1012655a9616167b17effaf8d86f254077a0c92687988f4f0dc8fcbd1ad22ac1"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
+        "size": 1605,
+        "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser.gz",
+        "packed_size": 585,
+        "packed_sha256": "038e443bbe6ef5fc355eeeced23ce9cb83cac89c9449beeddaef4f9cf8b30d97"
+      },
+      {
+        "path": "MonoBleedingEdge/etc/mono/mconfig/config.xml",
+        "size": 25817,
+        "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/MonoBleedingEdge/etc/mono/mconfig/config.xml.gz",
+        "packed_size": 3155,
+        "packed_sha256": "ea89c530a996e628d94bc5a8bdd85a4ab4f94ae4e69a134549e17e710411940f"
+      },
+      {
+        "path": "steam_appid.txt",
+        "size": 3,
+        "sha256": "ddfe0e8d462af661f81db36589c39882dc0f2330785b5d80cd34f2f520ad618f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/game/0.1.0/steam_appid.txt.gz",
+        "packed_size": 23,
+        "packed_sha256": "108c3880e8a97123bf1f27a27ee5641ef4ecd5e4367063203602fa0e3263e7e8"
+      }
+    ]
+  },
+  "patch_notes_url": "https://raw.githubusercontent.com/AuroraSkylines/extraction-releases/main/patch_notes.json"
+}
